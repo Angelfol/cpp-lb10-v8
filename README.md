@@ -46,15 +46,15 @@ int main()
 ## Сборка и запуск
 
 ```bash
-cmake -S . -B build-codex -DCMAKE_BUILD_TYPE=Debug
-cmake --build build-codex
-ctest --test-dir build-codex --output-on-failure
+cmake -S . -B -DCMAKE_BUILD_TYPE=Debug
+cmake --build 
+ctest --test-dir --output-on-failure
 ```
 
 Запуск демонстрации:
 
 ```bash
-./build-codex/demo
+./build/demo
 ```
 
 На Windows исполняемый файл может называться `demo.exe`.
